@@ -1,0 +1,2 @@
+Welcome to the epigenomics_uvic wiki!
+![](https://www.google.com/search?q=encode&client=firefox-b-d&sxsrf=ACYBGNSgKQyZa8S3ETpwmfaWl-eQhnx1Ww:1580986026231&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjGzvPz37znAhWiyIUKHe3wADwQ_AUoA3oECBAQBQ&biw=1440&bih=804#imgrc=g31299Qj63XL3M)
