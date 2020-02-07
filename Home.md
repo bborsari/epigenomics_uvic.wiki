@@ -19,7 +19,11 @@ The Bash shell is available on Linux and Mac OS. Read the documentation at Docke
 Use [VirtualBox](https://www.virtualbox.org/) or [VMWare player](https://www.vmware.com/es/products/workstation-player.html) to import this [virtual machine](https://public-docs.crg.es/rguigo/Data/dgarrido/ubuntu18withDocker.zip) with `Ubuntu 18.04` and Docker pre-installed. Follow the instructions provided [here](https://public-docs.crg.es/rguigo/Data/dgarrido/instructionsUbuntuVMwithDocker.pdf).
 
 ## 2. ChIP-seq processing and analysis<a name="ChIP-seq-processing-and-analysis"></a><br>
-
+The goal of a ChIP-seq experiment is to map the genomic location of a protein of interest (transcription factor, modified histone, RNA polymerase, etc.). In this section we will cover the following topics:
+* Workflow of a ChIP-seq experiment
+* How to analyze a ChIP-seq experiment
+* ENCODE ChIP-seq pipelines
+Learn more with our [slides](https://docs.google.com/presentation/d/1R_J-8BTPvpQxLQ2qyidXRgPb-xrLFLiI_fGPQct497Q/edit?usp=sharing) and [hands-on](https://github.com/bborsari/epigenomics_uvic/wiki/2.-ChIP%E2%80%90seq-processing-and-analysis).
 
 ## 3. Analysis of EN-TEx ChIP-seq data<a name="Analysis-of-EN-TEx-ChIP-seq-data"></a><br>
 
