@@ -27,7 +27,10 @@ The goal of a ChIP-seq experiment is to map the genomic location of a protein of
 Learn more with our [slides](https://docs.google.com/presentation/d/1R_J-8BTPvpQxLQ2qyidXRgPb-xrLFLiI_fGPQct497Q/edit?usp=sharing) and [hands-on](https://github.com/bborsari/epigenomics_uvic/wiki/2.-ChIP%E2%80%90seq-processing-and-analysis).
 
 ## 3. Analysis of EN-TEx ChIP-seq data<a name="Analysis-of-EN-TEx-ChIP-seq-data"></a><br>
-The EN-TEx project is the result of a joint effort of the [ENCODE](https://www.encodeproject.org/) and [GTEx](https://gtexportal.org/home/) projects.
+The EN-TEx project is the result of a joint effort of the [ENCODE](https://www.encodeproject.org/) and [GTEx](https://gtexportal.org/home/) consortia. 
+It's main goal is the expression and regulation analysis of personalized genomes. The project has generated a great resource of [multi-omics datasets](https://www.encodeproject.org/entex-matrix/?type=Experiment&status=released&internal_tags=ENTEx) (RNA-seq, ChIP-seq, ATAC-seq, DNase-seq, HiC, proteomics) across tissues and organs for four genotyped GTEx individuals.
+In this section we will analyze and compare ChIP-seq data of two tissues (stomach and sigmoid colon) of one donor.
+Learn more with our [hands-on](https://github.com/bborsari/epigenomics_uvic/wiki/3.-Analysis-of-EN%E2%80%90TEx-ChIP%E2%80%90seq-data).
 
 ## 4. ATAC-seq processing and analysis<a name="ATAC-seq-processing-and-analysis"></a><br>
 
