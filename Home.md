@@ -27,7 +27,7 @@ The goal of a ChIP-seq experiment is to map the genomic location of a protein of
 Learn more with our [slides](https://docs.google.com/presentation/d/1R_J-8BTPvpQxLQ2qyidXRgPb-xrLFLiI_fGPQct497Q/edit?usp=sharing) and [hands-on](https://github.com/bborsari/epigenomics_uvic/wiki/2.-ChIP%E2%80%90seq-processing-and-analysis).
 
 ## 3. Analysis of EN-TEx ChIP-seq data<a name="Analysis-of-EN-TEx-ChIP-seq-data"></a><br>
-
+The EN-TEx project is the result of a joint effort of the [ENCODE](https://www.encodeproject.org/) and [GTEx](https://gtexportal.org/home/) projects.
 
 ## 4. ATAC-seq processing and analysis<a name="ATAC-seq-processing-and-analysis"></a><br>
 
