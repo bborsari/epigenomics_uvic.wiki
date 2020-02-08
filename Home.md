@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 **[1. OS and software prerequisites](#os-and-software-prerequisites)**<br>
 **[2. ChIP-seq processing and analysis](#ChIP-seq-processing-and-analysis)**<br>
 **[3. Analysis of EN-TEx ChIP-seq data](#Analysis-of-EN-TEx-ChIP-seq-data)**<br>
