@@ -2,8 +2,6 @@
 **[1. OS and software prerequisites](#os-and-software-prerequisites)**<br>
 **[2. ChIP-seq processing and analysis](#ChIP-seq-processing-and-analysis)**<br>
 **[3. Analysis of EN-TEx ChIP-seq data](#Analysis-of-EN-TEx-ChIP-seq-data)**<br>
-**[4. ATAC-seq processing and analysis](#ATAC-seq-processing-and-analysis)**<br>
-**[5. Analysis of EN-TEx ATAC-seq data](#Analysis-of-EN-TEx-ATAC-seq-data)**<br>
 
 ## 1. OS and software pre-requisites <a name="os-and-software-prerequisites"></a><br>
 ### 1.1. OS
