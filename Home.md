@@ -29,5 +29,5 @@ The EN-TEx project is the result of a joint effort of the [ENCODE](https://www.e
 It's main goal is the expression and regulation analysis of personalized genomes. The project has generated a great resource of [multi-omics datasets](https://www.encodeproject.org/entex-matrix/?type=Experiment&status=released&internal_tags=ENTEx) (RNA-seq, ChIP-seq, ATAC-seq, DNase-seq, HiC, proteomics) across tissues and organs for four genotyped GTEx individuals.   
 In this section we will analyze and compare ChIP-seq data of two tissues (stomach and sigmoid colon) of one donor.
 Learn more with our hands-on about:
-* [3.1. how to navigate the ENCODE portal and run the _chip-nf_ pipeline]()
+* [3.1. how to navigate the ENCODE portal and run the _chip-nf_ pipeline](https://github.com/bborsari/epigenomics_uvic/wiki/3.1.-EN%E2%80%90TEx-ChIP%E2%80%90seq-data:-how-to-navigate-the-portal-and-run-the-chip-nf-pipeline)
 * [3.2. downstream analyses](https://github.com/bborsari/epigenomics_uvic/wiki/3.2.-EN%E2%80%90TEx-ChIP%E2%80%90seq-data:-downstream-analyses)
