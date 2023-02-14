@@ -1,6 +1,6 @@
 ## Contact<a name="contact"></a><br>
 Beatrice Borsari   
-beatrice.borsari@crg.eu   
+beatrice.borsari@gmail.com   
 _Computational Biology of RNA Processing (Guigó Lab)_  
 Centre for Genomic Regulation (CRG)  
 Parc de Recerca Biomèdica de Barcelona (PRBB)  
